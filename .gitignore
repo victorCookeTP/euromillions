@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+
+# Output files
+euromillions.csv
+cron.log
+
+# OS
+.DS_Store
